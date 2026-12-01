@@ -1,6 +1,6 @@
 # Grand Horizon — Hotel Booking System
 
-Full-stack **React + CSS + Python (Flask + SQLite)** hospitality operations suite built around the domain rules of the original Java console application (`java code/`), with persistent disk storage, interactive 2D/3D UI transitions, and isolated print-ready invoicing.
+Full-stack **React + CSS + Python (Flask + SQLite)** hospitality operations suite built around the domain rules of the original Java console application (`java code/`), with persistent disk storage and isolated print-ready invoicing.
 
 ---
 
@@ -92,13 +92,3 @@ Opens Vite dev server on **http://localhost:5173** proxying `/api` to Flask on `
 
 ---
 
-## REST API Surface
-
-| Resource | Endpoints |
-| :--- | :--- |
-| Health | `GET /api/health` |
-| Dashboard | `GET /api/dashboard` |
-| Rooms | `GET /api/rooms`, `POST /api/rooms`, `PATCH /api/rooms/<room_number>` |
-| Reservations | `GET /api/reservations`, `POST /api/reservations`, `PATCH /api/reservations/<id>`, `POST /api/reservations/<id>/(checkin\|checkout\|cancel)`, `GET /api/reservations/<id>/invoice` |
-| Customers | `GET /api/customers`, `POST /api/customers`, `PATCH /api/customers/<id>` |
-| Support Tickets | `GET /api/tickets`, `POST /api/tickets`, `POST /api/tickets/<id>/toggle` |
