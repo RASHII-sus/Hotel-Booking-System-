@@ -1,0 +1,35 @@
+# Environments & secrets
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*secret*
+*credentials*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# SQLite runtime databases
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+backend/data/
+
+# Node & Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Java compiled outputs
+*.class
+
+# OS & Editor
+.DS_Store
+Thumbs.db

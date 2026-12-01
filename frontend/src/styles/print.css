@@ -1,0 +1,39 @@
+@page {
+  size: auto;
+  margin: 12mm;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  body {
+    background: #ffffff !important;
+  }
+
+  .app-shell,
+  .no-print,
+  .toast {
+    display: none !important;
+  }
+
+  .invoice-print-root {
+    position: static !important;
+    display: block !important;
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+    padding: 0 !important;
+  }
+
+  .invoice-modal {
+    max-width: 100% !important;
+    width: 100% !important;
+    box-shadow: none !important;
+    border: 1px solid #d9d4c7 !important;
+    border-radius: 8px !important;
+    animation: none !important;
+    transform: none !important;
+  }
+}
