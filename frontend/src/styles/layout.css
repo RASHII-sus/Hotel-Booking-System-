@@ -105,9 +105,12 @@
 
 .main-content {
   flex: 1;
-  padding: 28px 34px 42px;
+  padding: 28px 34px 28px;
   max-width: 1440px;
   width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 .topbar {

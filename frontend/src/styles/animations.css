@@ -65,6 +65,7 @@
 
 .page-transition {
   animation: pageReveal 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+  margin-bottom: 28px;
 }
 
 .tilt-card {

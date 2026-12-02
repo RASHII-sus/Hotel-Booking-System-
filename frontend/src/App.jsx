@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useState } from "react";
+import Footer from "./components/layout/Footer";
 import Sidebar from "./components/layout/Sidebar";
 import Topbar from "./components/layout/Topbar";
 import AddGuestModal from "./components/modals/AddGuestModal";
@@ -285,6 +286,8 @@ export default function App() {
               )}
             </div>
           )}
+
+          <Footer />
         </main>
       </div>
 
