@@ -72,11 +72,12 @@ Hotel Boking System/
 ## Quick Start
 
 ### Production Mode (Single Server)
-Double-click **`start_gui.bat`** or run:
+Double-click **`GrandHorizonHotel.exe`** (desktop launcher window with live server logs and clean shutdown) or **`start_gui.bat`**, or run:
 ```powershell
 cd backend
 python run.py
 ```
+To rebuild `GrandHorizonHotel.exe` from `scripts/launcher/Program.cs`, run `.\scripts\build_exe.ps1`.
 Open **http://127.0.0.1:5000**.
 
 ### Development Mode (Hot Reload)

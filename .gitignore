@@ -27,8 +27,9 @@ backend/data/
 frontend/node_modules/
 frontend/dist/
 
-# Java compiled outputs
+# Java compiled outputs & local launchers
 *.class
+*.exe
 
 # OS & Editor
 .DS_Store
